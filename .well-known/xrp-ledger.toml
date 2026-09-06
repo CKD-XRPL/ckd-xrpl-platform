@@ -1,0 +1,10 @@
+[[ISSUERS]]
+address = "rBRzvfhPsY9dFEYwoRQ7GN7mZef3Cf1AZz"
+name = "Cooked"
+
+[[TOKENS]]
+issuer = "rBRzvfhPsY9dFEYwoRQ7GN7mZef3Cf1AZz"
+currency = "CKD"
+name = "CKD"
+desc = "CKD token on the XRP Ledger"
+icon = "https://ckdxrpl.com/icon.png"
